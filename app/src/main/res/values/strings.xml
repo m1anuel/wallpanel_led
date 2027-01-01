@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wallpanel LEDs</string>
+    <string name="status_starting">Starte</string>
+    <string name="hint_host">Broker-Host</string>
+    <string name="hint_port">Port</string>
+    <string name="hint_user">Benutzer</string>
+    <string name="hint_password">Passwort</string>
+    <string name="hint_prefix">Topic-Präfix</string>
+    <string name="save">Speichern und verbinden</string>
+    <string name="leds_heading">LEDs</string>
+    <string name="led_red">Rot: unbekannt</string>
+    <string name="led_green">Grün: unbekannt</string>
+    <string name="led_blue">Blau: unbekannt</string>
+    <string name="all_on">Alle an</string>
+    <string name="all_off">Alle aus</string>
+    <string name="battery">Akku-Optimierung ausnehmen</string>
+    <string name="help">Die drei Leuchten erscheinen in Home Assistant von selbst, sobald die Anmeldung klappt. Befehle sind ON und OFF. Rot, Grün und Blau schalten die gleichfarbige LED.</string>
+</resources>
